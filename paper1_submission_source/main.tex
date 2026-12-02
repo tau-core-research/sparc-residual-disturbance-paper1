@@ -421,8 +421,37 @@ The imported access-specific result is not a galaxy rotation law or an empirical
 Physical preparation, detector/clock calibration and stable $Q_{OS}$ remain assumptions; no Tau-exclusive observation follows.
 % END PAIR READOUT UPDATE 20260927
 
-\subsection{Canonical Three-Pillar Reduction (2026-11-14)}
-In the consolidated Three-Pillar canonical reduction of the upstream programme (Theorems U1--U4, F1--F4, \texttt{COV-DIR}, and \texttt{HOMOG-K4}), the symmetric $K_4$/Clifford projector lock uniquely fixes the seed ratio $r_{\mathrm{seed}} = 1/4$ and the orbital/collective logarithmic readout coefficient $\alpha_{\mathrm{OCSR}} = \frac{5\sqrt{3}}{24} \approx 0.360844$ without additional continuous parameters (conditional, \texttt{C04}; the galactic scale $a_0$ remains one fitted parameter, $k=1$, \texttt{D1}), leaving the explicit premise inventory, including the occupied non-triviality premise \texttt{POST-OCC-NU1} (\texttt{EAS-SNPR-N1}; \texttt{C24}). While this upstream reduction explains why the pre-frozen empirical benchmark $\alpha = 0.360$ used in Section~3 lies within $0.23\%$ of $\alpha_{\mathrm{OCSR}}$, the present paper evaluates only the pre-frozen SPARC audit score and leaves its marginal empirical claim boundary strictly unchanged.
+\subsection{Canonical Three-Pillar Reduction and Six-Model SPARC-175 Benchmark (2026-12-02)}
+In the consolidated Three-Pillar canonical reduction of the upstream programme (Theorems U1--U4, F1--F4, \texttt{COV-DIR}, and \texttt{HOMOG-K4}), the symmetric $K_4$/Clifford projector lock uniquely fixes the seed ratio $r_{\mathrm{seed}} = 1/4$ and the orbital/collective logarithmic readout coefficient $\alpha_{\mathrm{OCSR}} = \frac{5\sqrt{3}}{24} \approx 0.360844$ without additional continuous parameters (conditional, \texttt{C04}; the galactic scale $a_0 = (1.20 \pm 0.02_{\mathrm{stat}} \pm 0.15_{\mathrm{sys}})\times 10^{-10}\;\mathrm{m\,s^{-2}}$ remains one fitted parameter, $k=1$, \texttt{D1}), leaving the explicit premise inventory, including the occupied non-triviality premise \texttt{POST-OCC-NU1} (\texttt{EAS-SNPR-N1}; \texttt{C24}). While this upstream reduction explains why the pre-frozen empirical benchmark $\alpha = 0.360$ used in Section~3 lies within $0.23\%$ of $\alpha_{\mathrm{OCSR}}$, the present paper evaluates only the pre-frozen SPARC audit score and leaves its marginal empirical claim boundary strictly unchanged.
+
+Subsequently, the upstream 4-Gate first-principles condensate-core audit (\texttt{C41}, \texttt{verify\_\allowbreak condensate\_\allowbreak core\_\allowbreak first\_\allowbreak principles\_\allowbreak 4gate\_\allowbreak audit.py}) proved that supporting kiloparsec-scale galactic halo cores ($R_{\mathrm{core}} \sim 52\;\mathrm{kpc}$) via any universal microscopic barotropic quantum or superfluid pressure ($P(X) = C(X-X_0)^{1+n_{\mathrm{LE}}}$ across $n_{\mathrm{LE}}\in[0.5,3]$ or Fuzzy DM) is \texttt{PROVEN NO-GO} against Planck CMB acoustics and Lyman-$\alpha$ structure ($w_{A,0} = 2.745\times 10^{-12} \implies c_s(z_{\mathrm{eq}}) = 0.4215\,c$, $\lambda_{J,A,\mathrm{com}}^{\mathrm{rel}}(z_{\mathrm{eq}}) = 290.9\;\mathrm{Mpc}$ [$237.2\;\mathrm{Mpc}$ with active-pressure GR]; Fuzzy DM $m_A \le 1.998\times 10^{-24}\;\mathrm{eV}$). Instead, keeping microscopic $w_{A,0} \ll 10^{-18}$ preserves $100\%$ of CMB acoustics while post-turnaround coarse-grained Liouville Vlasov--Jeans phase-space dilution ($Q_{A,0} \le Q_{A,\mathrm{ta}} \implies c_{K,\max} = 1.820\text{--}4.606$, conditional on calibrated \texttt{C10} $c_{\mathrm{mix}} = 1/(4+\sqrt{3})$ and \texttt{C35} isolated-spiral baryon retention $f_{\mathrm{ret}} = 0.25$) enforces cored two-sector condensate profiles. Evaluated head-to-head across all $175$ official SPARC galaxies (\texttt{SPARC\_Lelli2016c.mrt}, $k_{\mathrm{gal}} = 0$ per galaxy, $\Upsilon_{\mathrm{disk}} = 0.50$, $\Upsilon_{\mathrm{bul}} = 0.70\,M_\odot/L_\odot$, global \texttt{D1} $a_0 = 1.20\times 10^{-10}\;\mathrm{m\,s^{-2}}$; Table~\ref{tab:paper1-upstream-c41-sparc175} and Figure~\ref{fig:paper1-upstream-c41-sparc175}), the two-sector \texttt{Tau Core C41} model ($c_K = 4.6059$) achieves the lowest per-galaxy median velocity error ($12.34\;\mathrm{km\,s^{-1}}$; pure-condensate $c_K = 1.820\text{--}2.995$ yields $12.41\;\mathrm{km\,s^{-1}}$). This upstream velocity-RMSE benchmark is recorded solely for cross-corpus context and modifies no frozen \texttt{rms\_log} disturbance score, label, or p-value in Sections~4--9.
+
+\begin{table}[htbp]
+\centering
+\caption{Upstream six-model velocity-RMSE comparison across all $175$ official SPARC galaxies ($k_{\mathrm{gal}} = 0$ per galaxy, $\Upsilon_{\mathrm{disk}} = 0.50$, $\Upsilon_{\mathrm{bul}} = 0.70$, global \texttt{D1} $a_0 = 1.20\times 10^{-10}\;\mathrm{m\,s^{-2}}$; \texttt{C41}). Frozen Paper~1 \texttt{rms\_log} disturbance audit statistics are unchanged.}
+\label{tab:paper1-upstream-c41-sparc175}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X r r r r r@{}}
+\toprule
+Model ($k_{\mathrm{gal}} = 0$) & Median RMSE [km/s] & Mean RMSE [km/s] & IQR [km/s] & Median $\chi^2/N$ & \texttt{C41} wins ($/175$) \\
+\midrule
+\textbf{Tau Core C41} (2-sector Liouville--Jeans, \texttt{C10/C35} cond.) & \textbf{12.34} & 16.55 & 15.74 & 10.92 & --- \\
+Tau Core COCA (1-sector screened QUMOND) & 12.45 & 16.53 & 15.25 & 10.51 & $87/175$ \\
+Tau Core TPG (unscreened OCSR) & 12.47 & 16.62 & 15.66 & 10.57 & $95/175$ \\
+RAR (McGaugh et al.\ 2016) & 13.60 & 16.93 & 15.33 & 10.46 & $104/175$ \\
+MOND (Simple $\mu$-interpolation) & 13.98 & 17.10 & 15.61 & 10.51 & $102/175$ \\
+Newton (baryons only, GR without dark halo) & 40.95 & 43.17 & 28.37 & 85.23 & $156/175$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig_c41_sparc175_6model_comparison_en.png}
+\caption{Upstream six-model SPARC-175 rotation-curve benchmark ($k_{\mathrm{gal}} = 0$, \texttt{D1} $a_0 = 1.20\times 10^{-10}\;\mathrm{m\,s^{-2}}$) comparing the three stages of the Tau Core programme---two-sector \texttt{C41} (\texttt{C10/C35} conditional), one-sector \texttt{COCA}, and unscreened \texttt{TPG}---against external baselines (\texttt{RAR}, \texttt{MOND} Simple, and \texttt{Newton} baryons). All frozen Paper~1 residual-blind A/C disturbance statistics remain strictly unchanged.}
+\label{fig:paper1-upstream-c41-sparc175}
+\end{figure}
 
 \section{Conclusion}
 The distance- and scale-controlled analysis finds a positive association between external structural-disturbance labels and fixed-score residual scatter. Externally disturbed or coherence-poor galaxies show larger scatter than externally regular disks, and the direction persists under matched and stratified controls.
